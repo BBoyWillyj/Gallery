@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>LUMINA | Artisan Product Gallery</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<div class="gallery-container">
+  <div class="gallery-header">
+    <div class="title-section">
+      <h1>objekt • gallery</h1>
+      <p>artisan selection · timeless design pieces</p>
+    </div>
+    <button class="theme-toggle" id="themeToggleBtn" aria-label="Switch between light and dark mode">
+      <!-- Sun / Moon hybrid icon: artistic minimal representation -->
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v1m0 16v1M5.6 5.6l.7.7m12.1 12.1l.7.7M3 12h1m16 0h1M5.6 18.4l.7-.7m12.1-12.1l.7-.7" stroke="currentColor"/>
+        <circle cx="12" cy="12" r="4" stroke="currentColor"/>
+        <path d="M12 2a10 10 0 1 0 10 10" stroke="currentColor" fill="none"/>
+      </svg>
+    </button>
+  </div>
+
+  <div class="cards-grid">
+    <!-- CARD 1: LUMINA VASE -->
+    <div class="product-card">
+      <div class="card-img">
+        <div class="badge">limited edition</div>
+        <img src="https://picsum.photos/id/39/400/500" alt="Minimalist ceramic vase with organic texture" loading="lazy">
+      </div>
+      <div class="card-content">
+        <h2 class="product-title">Helios Vase</h2>
+        <p class="product-desc">Hand-thrown stoneware with reactive glaze — each piece carries unique chromatic depth, evoking dawn horizons.</p>
+        <div class="price-row">
+          <span class="price">$189 <small>USD</small></span>
+          <button class="shop-link" aria-label="Discover Helios Vase">Discover <span>→</span></button>
+        </div>
+      </div>
+      <div class="card-footer">
+        <span>✨ matte finish</span>
+        <div class="rating">
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor" opacity="0.4"/></svg>
+          <span style="margin-left: 6px;">4.8</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2: AETHER LAMP -->
+    <div class="product-card">
+      <div class="card-img">
+        <div class="badge">new arrival</div>
+        <img src="https://picsum.photos/id/20/400/500" alt="Sculptural desk lamp with brushed metal and warm light" loading="lazy">
+      </div>
+      <div class="card-content">
+        <h2 class="product-title">Nocturne Lamp</h2>
+        <p class="product-desc">Adjustable brass & oak LED lamp, dimmable warm glow. Minimal silhouette meets functional art for modern interiors.</p>
+        <div class="price-row">
+          <span class="price">$247 <small>USD</small></span>
+          <button class="shop-link" aria-label="Explore Nocturne Lamp">Explore <span>→</span></button>
+        </div>
+      </div>
+      <div class="card-footer">
+        <span>⚡ energy class A+</span>
+        <div class="rating">
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <span style="margin-left: 6px;">5.0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3: SCULPTURAL MIRROR -->
+    <div class="product-card">
+      <div class="card-img">
+        <div class="badge">iconic</div>
+        <img src="https://picsum.photos/id/101/400/500" alt="Abstract organic mirror with carved wood frame" loading="lazy">
+      </div>
+      <div class="card-content">
+        <h2 class="product-title">Eunoia Mirror</h2>
+        <p class="product-desc">Organic ash wood frame, ripple silhouette. Handcrafted in atelier — distortion-free reflection with poetic presence.</p>
+        <div class="price-row">
+          <span class="price">$399 <small>USD</small></span>
+          <button class="shop-link" aria-label="Shop Eunoia Mirror">View <span>→</span></button>
+        </div>
+      </div>
+      <div class="card-footer">
+        <span>🌿 FSC certified</span>
+        <div class="rating">
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" width="12" height="12"><polygon points="12,17.3 18.2,21 16.1,13.9 22,9.2 14.8,8.6 12,2 9.2,8.6 2,9.2 7.9,13.9 5.8,21 12,17.3" fill="currentColor" opacity="0.4"/></svg>
+          <span style="margin-left: 6px;">4.9</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="./main.js"></script>
+</body>
+</html>
